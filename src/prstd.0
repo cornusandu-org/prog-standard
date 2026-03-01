@@ -1,0 +1,17 @@
+.TH PRSTD 0 "3/1/2026" "C/C++ ProgSTD" "Prog-Standard Specification"
+.SH What is it?
+Prog-Standard is a standard for the C and C++ languages
+dictating general syntax rules and recommended API formats.
+.SH SEE NEXT
+See sections 1-... to view PRSTD rules by running \fBprstd\fP \fI<section>\fP
+.SH COMMAND
+.B prstd
+.TP
+<section>
+.B Section/rule number, ranging from 1 upwards. Section 0 is this cover section.
+.P
+
+.SH NOTICE
+(c) Copyright 2026 Sandu Bogdan
+
+.SM Last edited on 3/1/2026.

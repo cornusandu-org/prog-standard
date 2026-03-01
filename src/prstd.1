@@ -1,0 +1,20 @@
+.TH PRSTD-1 1 "" "C/C++ ProgSTD" "Prog-Standard Specification"
+.SH SUMMARY
+Correct template syntax is with one space after the template
+keyword, no spaces between `<`/`>` and the template contents.
+.SH INCORRECT
+.IP 1.
+.B template<typename T>
+.IP 2.
+.B template < typename T>
+.IP 3.
+.B template <typename T >
+.IP
+.SH CORRECT
+.IP 1.
+.B template <typename T>
+.IP 2.
+.B template <typename A, typename B>
+.SH EXCEPTIONS
+.IP 1.
+When the template is empty: \fBtemplate<>\fP

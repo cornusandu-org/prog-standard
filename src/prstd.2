@@ -1,0 +1,12 @@
+.TH PRSTD-2 2 "" "C/C++ ProgSTD" "Prog-Standard Specification"
+.SH SUMMARY
+Where easily achievable, \fIvoid*\fP is preffered over templates for data transfer.
+.SH INCORRECT
+.IP 1.
+.B template <typename T>
+
+.B T get_data();
+.SH CORRECT
+.B void* get_data();
+.SH EXCEPTIONS
+Some exceptions to this rule are situations where the data may be a non-trivially copyable type.

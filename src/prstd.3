@@ -1,0 +1,32 @@
+.TH PRSTD-3 3 "" "C/C++ ProgSTD" "Prog-Standard Specification"
+.SH SUMMARY
+\fIClasses\fP are only to be used in the following scenarios:
+.IP 1.
+Where multiple instances of global state need to be able to coexist.
+.IP 2.
+Where cleanup behaviour is intended to run when the library is no longer used (\fBdestructors\fP)
+.SH INCORRECT
+.EX
+\fB
+#include <cstdio>
+
+class Logger {
+    public:
+    inline void log(const char* msg) {
+        printf("%s", msg);
+    }
+};
+\fP
+.EE
+.SH CORRECT
+.EX
+\fB
+class Counter {
+    public:
+    inline void incr_counter() {counter++;}
+    inline int get_counter() {return counter;}
+    private:
+    int counter;
+};
+\fP
+.EE

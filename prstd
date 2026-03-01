@@ -1,0 +1,12 @@
+#!/bin/sh
+
+if [ -d /usr/share/prstd ]; then
+    if [ $# -ne 1 ]; then
+        man /usr/share/prstd/prstd.0
+        exit
+    fi
+
+    man /usr/share/prstd/prstd.$1
+else
+    echo "Missing /usr/share/prstd. Are you sure you have PRSTD installed?"
+fi
